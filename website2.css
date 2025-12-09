@@ -1,0 +1,484 @@
+body{
+	font-family: 'Poppins', sans-serif;
+}
+
+.container{
+width: 80%;
+margin: auto;
+}
+.navs ul li a{
+text-decoration: none;
+color: black;
+margin-left: 50px;
+}
+.navs ul li{
+display:inline ;
+}
+.main{
+display: flex;
+justify-content: space-between;
+}
+
+#get{
+	background-color: orangered;
+	padding: 5px 8px;
+	color: white;
+}
+
+.logo a{
+	text-decoration: none;
+	display: flex;
+
+}
+
+span{
+	margin-top: 18px;
+	font-size: 25px;
+	padding-left: 10px;
+}
+.parent{
+display: flex;
+justify-content:space-between;
+/*padding-top: 70px 0px;*/
+}
+.backgrcolor{
+background-color: whitesmoke;
+padding: 80px 0px;
+}
+.three img{
+height: 90%;
+width: 150%;
+}
+.two p{
+width: 80%;
+font-size: 25px;
+}
+.two h1{
+width: 60%;
+font-size: 55px;
+}
+
+.shop:hover{
+background-color: white;
+border: 2px solid red;
+color: red;
+}
+
+
+.cont:hover{
+background-color: white;
+border: 2px solid black;
+color: black;
+}
+
+.four{
+text-align: center;
+}
+.four h1{
+padding-top: 50px;
+}
+.five a{
+text-decoration: none;
+color: black;
+}
+.six a{
+text-decoration: none;
+color: black;
+}
+.seven a{
+text-decoration: none;
+color: black;
+}
+
+.class{
+display: grid;
+grid-template-columns: 33% 33% 33%;
+gap: 10px;
+text-align: center;
+}
+
+.five{
+border: 2px solid lightgrey;
+border-radius: 8px;
+cursor: pointer;
+}
+.six{
+border: 2px solid lightgrey;
+border-radius: 8px;
+cursor: pointer;
+
+}
+.seven{
+border: 2px solid lightgrey;
+border-radius: 8px;
+cursor: pointer;
+
+}
+
+.eight{
+text-align: center;
+color: black;
+}
+.draw{
+display: grid;
+grid-template-columns: 70% 30%;
+gap:20px;
+}
+.ten img{
+height:60%;
+width:40%;
+margin-top: 30px;
+}
+
+.second img{
+	width: 30%;
+	/*height: 60%;*/
+}
+
+.fourth img{
+height:60%;
+width:40%;
+margin-top: 30px;
+}
+.first a{
+background-color: black;
+color: white;
+padding: 12px;
+text-decoration: none;     
+}
+
+.first a:hover{
+background-color: white;
+border: 2px solid black;
+transition: 2s;
+color: black;
+}
+
+.third a{
+background-color: black;
+color: white;
+padding: 12px;
+text-decoration: none;     
+}
+
+.third a:hover{
+background-color: white;
+border: 2px solid black;
+color: black;
+transition: 2s;
+}
+
+.nine a{
+background-color: black;
+color: white;
+padding: 12px;
+text-decoration: none;     
+}
+
+.nine a:hover{
+background-color: white;
+border: 2px solid black;
+color: black;
+transition: 2s;
+}
+.logoo a{
+background-color: black;
+color: white;
+padding: 10px;
+text-decoration: none;  
+}
+.logoo{
+text-align: center;
+margin-top: 25px;
+}
+.logoo a:hover{
+background-color: white;
+border: 2px solid black;
+color: black;
+transition: 2s;
+}
+.fifth{
+background-image: url("image.png");
+background-position:center;
+background-size: cover;
+color: white;
+font-size: 50px;
+text-align: center;
+height: 500px;
+}
+.fifth h1{
+padding-top: 220px;
+}
+.customer{
+text-align: center;
+}
+.name{
+border-bottom: 1px solid black;
+padding:15px 0px;
+width: 40%;
+}
+.name input{
+	border: none;
+	padding: 10px;
+}
+.phoneno input{
+	padding: 10px;
+	border: none;
+}
+.mail input{
+	padding: 10px;
+	border: none;
+}
+.msg input{
+	padding: 10px;
+	border: none;
+}
+.msg{
+border-bottom: 1px solid black;
+width: 40%;
+padding:25px 0px;
+}
+.phoneno{
+border-bottom: 1px solid black;
+width: 40%;
+padding:15px 0px;
+}
+.mail{
+border-bottom: 1px solid black;
+width: 40%;
+padding:15px 0px;
+}
+.shop{
+	border: 2px solid red;
+	background-color: red;
+	color: white;
+	padding: 5px 10px;
+	text-decoration: none;
+}
+
+.cont{
+	border: 2px solid black;
+	background-color: black;
+	color: white;
+	padding: 5px 10px;
+	text-decoration: none;
+}
+.class h2{
+color: orange;
+}
+.second{
+	height: 30%;
+}
+.pic{
+background-image: url("lemons.png");
+background-position: right;
+/*background-size: cover;*/
+padding: 50px 0px;
+background-repeat: no-repeat;
+}
+.button a{
+	padding: 5px 10px;
+	text-decoration: none;
+}
+
+.map iframe{
+	width: 100%;
+}
+.marble{
+display: flex;
+justify-content: space-between;
+}
+.marble a{
+text-decoration: none;
+font-size: 20px;
+}
+.marble h2{
+text-align: center;
+}
+.nthg{
+padding-top: 10px;
+}
+.nthg input{
+padding:  8px 12px;
+background-color: red;
+color: white;
+border: none;
+}
+.bgrcolor{
+background-color: whitesmoke;
+padding-bottom: 5px; 
+}
+.last{
+padding-top: 2px;
+text-align: center;
+}
+.marble ul li{
+list-style: none;
+}
+.get{
+background-color: red;
+color: white;
+border: 2px solid red;
+}
+.button{
+padding-top: 10px;
+}
+.none{
+background-color: red;
+padding: 5px 8px;
+color: white;
+}
+.last{
+margin-top: 15px;
+}
+.fruits a{
+color: black;
+}
+.services a{
+color: black;
+}
+.list a{
+color: black;
+}
+.five:hover{
+border-top:4px solid red;
+transition: 4s;
+}
+.five{
+padding: 10px;
+}
+.six{
+padding: 10px;
+}
+.seven{
+padding: 10px;
+}
+.nine p{
+margin-bottom: 30px;
+}
+.first p{
+margin-bottom: 30px;
+}
+.third p{
+margin-bottom: 30px;
+}
+.button {
+margin-top: 20px;
+}
+.last{
+margin-right: 120px;
+}
+.fa-arrow-right{
+	border: 2px solid black;
+	background-color: black;
+	color: white;
+	padding: 7px 5px;
+	border-radius: 50%;
+}
+
+.fa-arrow-left{
+	border: 2px solid black;
+	background-color: black;
+	color: white;
+	padding: 7px 5px;
+	border-radius: 50%;
+	margin-left: 5px;
+}
+
+.icon{
+	text-align: center;
+}
+
+.fa-arrow-right:hover{
+background-color: orangered;
+border: 2px solid orangered;
+transition: 2s;
+}
+.fa-arrow-left:hover{
+background-color: orangered;
+border: 2px solid orangered;
+transition: 2s;
+}
+.us i{
+font-size: 35px;
+}
+.div input{
+padding: 10px;
+}
+
+@media screen and (min-width:320px) and (max-width:468px){
+
+.two h1{
+font-size: 30px;
+
+}
+.two p{
+font-size: 15px;
+}
+.main{
+	display: block;
+
+}.navs{
+	display: none;
+}
+.parent{
+	display: block;
+}
+.three img{
+	width: 100%;
+	height: 100%;
+	margin-top: 20px;
+}
+.draw{
+display: block;
+}
+.class{
+display: block;
+}
+.six{
+	margin: 20px 0px;
+}
+.second{
+	margin-top: 20px;
+}
+.fifth{
+width:100%;
+}
+.fifth h1{
+font-size: 40px;
+}
+.customer img{
+width: 100%;
+}
+.pic{
+background-image: none;
+}
+.marble{
+display: block;
+}
+.name{
+	width: 100%;
+}
+.phoneno{
+width:100%;
+}
+.mail{
+width: 100%;
+}
+.msg{
+width: 100%;
+}
+.fruits{
+	/*text-align: center;*/
+}
+.marble h2{
+	text-align: left;
+}
+.last{
+display: block;
+margin-right: 10px;
+}
+.laast{
+margin-right: 10px;
+margin-top: 15px;
+}
